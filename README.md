@@ -43,3 +43,8 @@ Open the file on GitHub, click the pencil icon to edit, and commit. To change a 
 
 ## Changing the look
 Colors are at the top of `index.html` under `:root`. For example, change `--accent:#7ee787` (green) to `#79c0ff` for blue.
+
+## In the news section
+Each story is one `<article class="news-item">` in `index.html`. Copy one to add a story.
+To show a logo, put a small image in `images/news/` with the file name used in that item
+(`rutgers-mae.png`, `rutgers-techfinder.png`). Until you do, a simple icon shows instead.
