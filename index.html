@@ -36,7 +36,7 @@
 
   /* ---------- top nav ---------- */
   nav{position:sticky;top:0;z-index:10;background:rgba(11,13,18,.72);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav .wrap{display:flex;align-items:center;justify-content:flex-end;height:60px}
   .brand{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--text);letter-spacing:.3px}
   .brand span{color:var(--accent);font-style:italic}
   .links{display:flex;gap:24px;font-size:14px}
@@ -170,6 +170,8 @@
 <canvas id="quantum" aria-hidden="true"></canvas>
 
 <nav>
+  <div class="wrap">
+    <div class="links">
       <a href="#about">About</a><a href="#news">News</a><a href="#projects">Research</a><a href="#skills">Skills</a>
       <a href="#publications">Publications</a><a href="#cv">CV</a><a href="#contact">Contact</a>
     </div>
@@ -188,7 +190,7 @@
     </div>
     <div>
       <p class="eyebrow">Sensors &amp; measurement · lithium-ion batteries · quantum &amp; nanoscale sensing</p>
-      <h1>Mohammad (Alex) Shoghi Tekmedash</h1>
+      <h1>Mohammad (Alex)<br>Shoghi Tekmedash</h1>
       <p class="role">Ph.D. Candidate, Mechanical Engineering @ Rutgers University</p>
       <p class="bio">
         I build sensors and measurement tools that see how heat moves, from inside lithium-ion battery cells
@@ -602,7 +604,7 @@
         x.beginPath(); x.arc(R.x, R.y, R.r, 0, 6.283); x.strokeStyle = 'rgba(' + R.col + ',' + R.a + ')'; x.lineWidth = 1; x.stroke();
         if (R.a < 0.02) ripples.splice(n, 1);
       }
-      if (!reduce) requestAnimationFrame(frame);
+      requestAnimationFrame(frame);   // keep animating even if the computer's 'reduce animations' setting is on
     }
     size(); window.addEventListener('resize', size); frame();
   })();
