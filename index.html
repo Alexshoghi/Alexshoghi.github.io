@@ -161,11 +161,43 @@
   /* ---------- conference presentations ---------- */
   .subhead{font-family:var(--serif);font-weight:600;font-size:26px;margin:38px 0 16px;color:var(--text)}
   .pubs .d{font-size:14px;color:var(--text);margin:4px 0 2px;opacity:.9}
+
+  /* =========================================================
+     SIMPLE PROFESSIONAL THEME (light, no animation)
+     ========================================================= */
+  :root{
+    --bg:#ffffff; --panel:#ffffff; --panel-2:#f4f5f7; --line:#e3e5ea;
+    --text:#1d2330; --muted:#5b6475; --accent:#1f4e8c; --accent-2:#1f4e8c;
+    --serif:Georgia,"Times New Roman",serif;
+  }
+  body{background:#fff;color:var(--text)}
+  nav{background:rgba(255,255,255,.95);backdrop-filter:none}
+  .links a{color:var(--muted)} .links a:hover{color:var(--accent)}
+  .hero{padding:56px 0 40px;gap:40px;grid-template-columns:220px 1fr}
+  .photo{width:220px;height:220px;box-shadow:none;border:1px solid var(--line);background:var(--panel-2)}
+  .photo .ph b,.card .img .ph i{color:#b8bfcc}
+  .eyebrow{font-family:var(--sans);font-style:normal;font-size:15px;color:var(--muted)}
+  h1{font-size:42px;line-height:1.15}
+  .btn{background:#fff;color:var(--text);border-color:var(--line)}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--accent);color:#fff;border:1px solid var(--accent)}
+  .btn.primary:hover{color:#fff;filter:none;opacity:.9}
+  h2{font-size:30px}
+  .area,.card,.stat,.news-item,.skill,.pubs li{backdrop-filter:none;box-shadow:none}
+  .area:hover,.card:hover{transform:none;box-shadow:none;border-color:#c9ced8}
+  .area-k,.meta,.news-src,.pubs .v{color:var(--accent)}
+  .card .img .ph{background:var(--panel-2)}
+  .kind{background:#e8eef7;color:var(--accent)}
+  .tag{color:#3b4658;background:var(--panel-2);border-color:var(--line)}
+  .filters button{background:#fff}
+  .filters button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+  .news-logo svg{stroke:var(--accent)}
+  .row::before{box-shadow:none;background:var(--accent)}
+  .row .when{color:var(--accent)}
 </style>
 </head>
 <body>
 
-<canvas id="quantum" aria-hidden="true"></canvas>
 
 <nav>
   <div class="wrap">
@@ -234,7 +266,7 @@
        - the source and date, the headline and its link, and two or three sentences
   -->
   <section id="news">
-    <h2>In the news <span class="ket">|highlights⟩</span></h2>
+    <h2>In the news</h2>
     <div class="news">
 
       <article class="news-item">
@@ -266,7 +298,7 @@
        Put each picture in images/projects/ with the file name shown in its <img>.
   -->
   <section id="projects">
-    <h2>Research &amp; projects <span class="ket">|research⟩</span></h2>
+    <h2>Research &amp; projects</h2>
     <div class="filters" id="filters">
       <button class="on" data-f="all">All</button>
       <button data-f="battery">Batteries</button>
@@ -286,17 +318,7 @@
           <h3>Real-Time Battery Health from Anisotropic Thermal Conductivity</h3>
           <p><span class="kind">Experimental work</span> A thin sensor mounted on the outside of a lithium-ion cell measures how heat flows through it in three directions. As the cell ages, its inner layers degrade and the ratio of in-plane to through-plane thermal conductivity rises, so tracking that ratio reveals the state of health in real time. The value: health can be checked cell by cell in the field, without electrical tests and without taking the cell out of its pack.</p>
           <div class="tags"><span class="tag">lithium-ion batteries</span><span class="tag">state of health</span><span class="tag">anisotropic thermal conductivity</span><span class="tag">thin-film sensor</span><span class="tag">non-invasive diagnostics</span><span class="tag">thermal transport</span></div>
-          <div class="out"><a href="https://doi.org/10.1002/adfm.77921" target="_blank">[paper] Advanced Functional Materials</a></div>
-        </div>
-      </article>
-
-      <article class="card" data-cat="quantum fab char sensing">
-        <div class="img"><img src="images/projects/sthm-probe.jpg" alt="Custom SThM probe"><div class="ph"><i>ψ</i></div></div>
-        <div class="body">
-          <div class="meta">Rutgers · ongoing</div>
-          <h3>Custom Scanning Thermal Microscope Probes</h3>
-          <p>Used FIB milling to pattern platinum serpentine heaters onto commercial AFM probes, turning them into probes that map temperature, topography and local current at the nanoscale.</p>
-          <div class="tags"><span class="tag">FIB milling</span><span class="tag">AFM</span><span class="tag">SThM / C-SThM</span><span class="tag">micro-nanoscal probe design</span></div>
+          <div class="out"><a href="https://doi.org/10.1002/adfm.77921" target="_blank">[paper] doi:10.1002/adfm.77921</a></div>
         </div>
       </article>
 
@@ -382,6 +404,16 @@
         </div>
       </article>
 
+      <article class="card" data-cat="quantum fab char sensing">
+        <div class="img"><img src="images/projects/sthm-probe.jpg" alt="Custom SThM probe"><div class="ph"><i>ψ</i></div></div>
+        <div class="body">
+          <div class="meta">Rutgers · ongoing</div>
+          <h3>Custom Scanning Thermal Microscope Probes</h3>
+          <p>Used FIB milling to pattern platinum serpentine heaters onto commercial AFM probes, turning them into probes that map temperature, topography and local current at the nanoscale.</p>
+          <div class="tags"><span class="tag">FIB milling</span><span class="tag">AFM</span><span class="tag">SThM / C-SThM</span><span class="tag">micro-nanoscal probe design</span></div>
+        </div>
+      </article>
+
       <article class="card" data-cat="fab sensing">
         <div class="img"><img src="images/projects/nanopore.jpg" alt="Tunable nanopore sensor"><div class="ph"><i>ψ</i></div></div>
         <div class="body">
@@ -408,7 +440,7 @@
 
   <!-- =========================== SKILLS =========================== -->
   <section id="skills">
-    <h2>Skills <span class="ket">|toolkit⟩</span></h2>
+    <h2>Skills</h2>
     <div class="skills">
       <div class="skill"><h4>Nanofabrication</h4><div class="tags"><span class="tag">EBL</span><span class="tag">ALD</span><span class="tag">thin-film deposition</span><span class="tag">lithography</span><span class="tag">wet / ion etching</span></div></div>
       <div class="skill"><h4>Characterization</h4><div class="tags"><span class="tag">SEM/EDS</span><span class="tag">FIB</span><span class="tag">AFM</span><span class="tag">SThM</span><span class="tag">C-SThM</span><span class="tag">profilometry</span><span class="tag">IR thermography</span></div></div>
@@ -421,7 +453,7 @@
 
   <!-- =========================== PUBLICATIONS =========================== -->
   <section id="publications">
-    <h2>Publications <span class="ket">|papers⟩</span></h2>
+    <h2>Publications</h2>
     <ul class="pubs">
       <li><div class="t">Realtime Battery State-of-Health Diagnosis via Sensing of Cell's Anisotropic Thermal Conductivity</div>
         <div class="a"><b>M. Shoghi Tekmedash</b>, R. Mohanty, J. Leber, D. Nageb, M. Richard, Sh. Singh, A. Reihani</div>
@@ -438,9 +470,12 @@
       <li><div class="t">Spatially Aware Integrated Quantum Materials for Battery Thermal Sensing</div>
         <div class="a"><b>M. Shoghi Tekmedash</b>, R. K. Patel, R. Mohanty, S. Ramanathan, A. Reihani</div>
         <div class="v">Advanced Functional Materials (under review) · U.S. Provisional Application 64/001,045</div></li>
+      <!-- HIDDEN PAPER (in preparation): to show it again once it is published,
+           delete these first two lines and the "END HIDDEN PAPER" line below, then add the journal name and DOI.
       <li><div class="t">Analytical Solution for Frequency-Domain Heat Conduction in Orthotropic Media under Localized Harmonic Heating</div>
         <div class="a"><b>M. Shoghi Tekmedash</b>, A. Reihani</div>
         <div class="v">In preparation</div></li>
+      END HIDDEN PAPER -->
     </ul>
 
     <!-- Conference presentations: newest first. Copy one <li> to add another. -->
@@ -475,7 +510,7 @@
 
   <!-- =========================== CV / TIMELINE =========================== -->
   <section id="cv">
-    <h2>Education &amp; honors <span class="ket">|path⟩</span></h2>
+    <h2>Education &amp; honors</h2>
     <div class="timeline">
       <div class="row"><div class="when">2023 – 2027</div><div class="what">Ph.D., Mechanical Engineering, <b>Rutgers University</b> <span>· GPA 3.90/4</span></div></div>
       <div class="row"><div class="when">2020 – 2023</div><div class="what">M.Sc., Mechanical Engineering, <b>Sharif University of Technology</b> <span>· GPA 4.00/4</span></div></div>
@@ -491,7 +526,7 @@
 
   <!-- =========================== CONTACT =========================== -->
   <section id="contact">
-    <h2>Contact <span class="ket">|reach out⟩</span></h2>
+    <h2>Contact</h2>
     <p class="closing"></p>
     <p>Email <a href="mailto:a.shoghi@rutgers.edu">a.shoghi@rutgers.edu</a> · Piscataway, NJ</p>
   </section>
@@ -523,89 +558,7 @@
   document.querySelectorAll('.area').forEach(function(a){a.addEventListener('click',function(){var b=document.querySelector('#filters button[data-f="'+a.getAttribute('data-go')+'"]');if(b)b.click();});});
   document.querySelectorAll('.news-logo img').forEach(function(img){function miss(){img.style.display='none';img.nextElementSibling.style.display='block';}img.addEventListener('error',miss);if(img.complete&&img.naturalWidth===0)miss();});
   document.getElementById('yr').textContent = new Date().getFullYear();
-  // ===== Quantum background: particles hop between energy levels and tunnel sideways =====
-  (function(){
-    var c = document.getElementById('quantum'), x = c.getContext('2d');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var W, H, levels = [], parts = [], jumps = [], ripples = [], t = 0;
-    var COLORS = ['143,211,255', '199,166,255', '255,214,153'];
-    function newPart(){
-      var L = Math.floor(Math.random() * levels.length);
-      return {x: Math.random() * W, L: L, y: levels[L], v: (Math.random() < .5 ? -1 : 1) * (0.15 + Math.random() * 0.35),
-              r: 1.2 + Math.random() * 1.8, ph: Math.random() * 6.28, col: COLORS[Math.floor(Math.random() * COLORS.length)], busy: false};
-    }
-    function size(){
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = c.clientWidth; H = c.clientHeight; c.width = W * dpr; c.height = H * dpr; x.setTransform(dpr, 0, 0, dpr, 0, 0);
-      levels = []; for (var i = 0; i < 6; i++) levels.push(H * (0.16 + 0.72 * i / 5));
-      parts = []; jumps = []; ripples = [];
-      var count = Math.round(Math.min(46, Math.max(16, W / 30)));
-      for (var k = 0; k < count; k++) parts.push(newPart());
-    }
-    function startJump(p){
-      var to = p.L + (Math.random() < .5 ? -1 : 1);
-      if (to < 0 || to >= levels.length) to = p.L + (p.L === 0 ? 1 : -1);
-      var tunnel = Math.random() < 0.35;      // some particles tunnel sideways instead of changing level
-      var tx = tunnel ? Math.max(20, Math.min(W - 20, p.x + (Math.random() < .5 ? -1 : 1) * (160 + Math.random() * 260)))
-                      : p.x + (Math.random() - .5) * 120;
-      p.busy = true;
-      jumps.push({p: p, x0: p.x, y0: p.y, x1: tx, y1: tunnel ? p.y : levels[to], k: 0, tunnel: tunnel, to: tunnel ? p.L : to});
-      ripples.push({x: p.x, y: p.y, r: 0, a: .45, col: p.col});
-    }
-    function wave(y, amp, freq, speed, alpha){
-      var center = W * 0.5 + Math.sin(t * speed) * W * 0.35;
-      x.beginPath();
-      for (var X = 0; X <= W; X += 8){
-        var env = Math.exp(-Math.pow((X - center) / (W * 0.22), 2));
-        var Y = y + Math.sin(X * freq + t * speed * 6) * amp * env;
-        if (X === 0) x.moveTo(X, Y); else x.lineTo(X, Y);
-      }
-      x.strokeStyle = 'rgba(143,211,255,' + alpha + ')'; x.lineWidth = 1.2; x.stroke();
-    }
-    function frame(){
-      t += 0.008;
-      x.clearRect(0, 0, W, H);
-      for (var i = 0; i < levels.length; i++){            // energy levels
-        x.beginPath(); x.moveTo(0, levels[i]); x.lineTo(W, levels[i]);
-        x.setLineDash([2, 10]); x.strokeStyle = 'rgba(154,163,178,0.10)'; x.lineWidth = 1; x.stroke(); x.setLineDash([]);
-      }
-      var bx = W * 0.62;                                   // faint potential barrier
-      var g = x.createLinearGradient(bx - 30, 0, bx + 30, 0);
-      g.addColorStop(0, 'rgba(199,166,255,0)'); g.addColorStop(.5, 'rgba(199,166,255,0.06)'); g.addColorStop(1, 'rgba(199,166,255,0)');
-      x.fillStyle = g; x.fillRect(bx - 30, 0, 60, H);
-      wave(H * 0.30, 26, 0.035, 0.9, 0.10); wave(H * 0.74, 18, 0.05, -0.7, 0.07);   // drifting wave packets
-      for (var j = 0; j < parts.length; j++){              // particles
-        var p = parts[j];
-        if (!p.busy){
-          p.x += p.v; if (p.x < -10) p.x = W + 10; if (p.x > W + 10) p.x = -10;
-          p.y = levels[p.L] + Math.sin(t * 3 + p.ph) * 2.5;
-          if (Math.random() < 0.0025) startJump(p);
-        }
-        var glow = x.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 7);
-        glow.addColorStop(0, 'rgba(' + p.col + ',0.55)'); glow.addColorStop(1, 'rgba(' + p.col + ',0)');
-        x.fillStyle = glow; x.beginPath(); x.arc(p.x, p.y, p.r * 7, 0, 6.283); x.fill();
-        x.fillStyle = 'rgba(' + p.col + ',0.95)'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, 6.283); x.fill();
-      }
-      for (var m = jumps.length - 1; m >= 0; m--){         // quantum jumps along a dashed arc
-        var J = jumps[m]; J.k += 0.022; var k = Math.min(J.k, 1);
-        var mx = (J.x0 + J.x1) / 2, my = Math.min(J.y0, J.y1) - (J.tunnel ? 60 : 40);
-        x.beginPath(); x.moveTo(J.x0, J.y0); x.quadraticCurveTo(mx, my, J.x1, J.y1);
-        x.setLineDash([3, 6]); x.strokeStyle = 'rgba(' + J.p.col + ',' + Math.max(0, 0.35 * (1 - Math.abs(k - .5) * 1.6)) + ')';
-        x.lineWidth = 1; x.stroke(); x.setLineDash([]);
-        var q = 1 - k;
-        J.p.x = q * q * J.x0 + 2 * q * k * mx + k * k * J.x1;
-        J.p.y = q * q * J.y0 + 2 * q * k * my + k * k * J.y1;
-        if (J.k >= 1){ J.p.L = J.to; J.p.busy = false; ripples.push({x: J.x1, y: J.y1, r: 0, a: .5, col: J.p.col}); jumps.splice(m, 1); }
-      }
-      for (var n = ripples.length - 1; n >= 0; n--){       // ripples where a particle leaves or lands
-        var R = ripples[n]; R.r += 0.9; R.a *= 0.965;
-        x.beginPath(); x.arc(R.x, R.y, R.r, 0, 6.283); x.strokeStyle = 'rgba(' + R.col + ',' + R.a + ')'; x.lineWidth = 1; x.stroke();
-        if (R.a < 0.02) ripples.splice(n, 1);
-      }
-      requestAnimationFrame(frame);   // keep animating even if the computer's 'reduce animations' setting is on
-    }
-    size(); window.addEventListener('resize', size); frame();
-  })();
+
 
 </script>
 </body>
